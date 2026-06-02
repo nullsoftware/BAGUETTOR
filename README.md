@@ -2,6 +2,7 @@
 layout: default
 title: BR-1 Technical Design Document
 nav_order: 1
+permalink: /
 ---
 
 # The Baguettor (BR-1)

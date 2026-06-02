@@ -12,7 +12,6 @@ heading_anchors: true
 footer_content: "&copy; 2026 Institute of Plush-Catalyzed Energy Research (IPCER) &middot; All rights reserved"
 
 # Callout styling
-callouts_level: quiet
 callouts:
   warning:
     title: Warning
