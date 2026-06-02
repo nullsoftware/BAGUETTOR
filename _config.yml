@@ -1,1 +1,8 @@
-remote_theme: liamg/jekyll-theme-abysm
+remote_theme: just-the-docs/just-the-docs
+
+# Site settings
+title: The Baguettor (BR-1)
+description: A Novel Plush-Mediated Carbohydrate Thermal Reactor
+
+# Force the dark color scheme permanently
+color_scheme: dark
