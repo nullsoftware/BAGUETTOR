@@ -1,3 +1,9 @@
+---
+layout: default
+title: BR-1 Technical Design Document
+nav_order: 1
+---
+
 # The Baguettor (BR-1)
 ### A Novel Plush-Mediated Carbohydrate Thermal Reactor
 
@@ -123,7 +129,8 @@ Reaction intensity in the BR-1 is governed primarily by two parameters:
 
 In the event of an overcritical cuddle reaction or uncontrolled heat spike, the following emergency sequence is initiated:
 
-> ⚠️ **SCRAM PROTOCOL — BR-1 EMERGENCY SHUTDOWN**
+{: .warning }
+> **SCRAM PROTOCOL — BR-1 EMERGENCY SHUTDOWN**
 
 1. **Baguette Rod Extraction** — All baguette rods are rapidly withdrawn from the PCV, removing the primary reaction stimulus.
 2. **Crumb Dispersal** — Pre-consumed baguette remnants (breadcrumbs) are dispersed throughout the PCV. KTPAs shift to low-energy breadcrumb foraging, significantly reducing average velocity.
@@ -146,7 +153,8 @@ Given dual degradation pathways ([Section 3.3](#33-dual-degradation-of-baguette-
 - Surface reactivity, evidenced by KTPA approach velocity
 - Baguette structural integrity — a limp or fully soggy baguette with reduced KTPA interest indicates **end-of-life**
 
-> ⚠️ **Recommended grade:** *Baguette de Tradition Française*. Premium crust structure enhances surface area and prolongs active fuel life. Supermarket sliced baguette is strongly discouraged and may void reactor warranty.
+{: .warning }
+> **Recommended grade:** *Baguette de Tradition Française*. Premium crust structure enhances surface area and prolongs active fuel life. Supermarket sliced baguette is strongly discouraged and may void reactor warranty.
 
 ### 6.2 KTPA Welfare Considerations
 
