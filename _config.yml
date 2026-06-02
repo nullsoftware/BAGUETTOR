@@ -6,7 +6,8 @@ description: A Novel Plush-Mediated Carbohydrate Thermal Reactor
 color_scheme: dark
 
 # Just the Docs features
-search_enabled: true
+search_enabled: false
+nav_enabled: false
 heading_anchors: true
 
 footer_content: "&copy; 2026 Institute of Plush-Catalyzed Energy Research (IPCER) &middot; All rights reserved"
